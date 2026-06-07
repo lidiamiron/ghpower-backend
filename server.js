@@ -14,13 +14,16 @@ app.use(express.json());
 
 app.use("/uploads", express.static("uploads"));
 
-const SECRET_KEY = "ghpower_secret_key";
+const SECRET_KEY = process.env.JWT_SECRET || "ghpower_secret_key";
+
+require("dotenv").config();
 
 const db = mysql.createConnection({
-  host: "localhost",
-  user: "root",
-  password: "",
-  database: "gh_power",
+  host: process.env.DB_HOST,
+  user: process.env.DB_USER,
+  password: process.env.DB_PASSWORD,
+  database: process.env.DB_NAME,
+  port: process.env.DB_PORT,
 });
 
 db.connect((err) => {
