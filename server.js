@@ -8,7 +8,11 @@ const path = require("path");
 
 const app = express();
 
-app.use(cors());
+app.use(
+  cors({
+    origin: ["https://gh-power.netlify.app", "http://localhost:5173"],
+  })
+);
 
 app.use(express.json());
 
