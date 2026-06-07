@@ -708,8 +708,6 @@ app.delete("/api/contactos/:id", verifyToken, (req, res) => {
   });
 });
 
-const PORT = process.env.PORT || 5000;
-
-app.listen(PORT, () => {
-  console.log(`Servidor corriendo en puerto ${PORT}`);
+app.listen(5000, () => {
+  console.log("🚀 SERVIDOR CORRIENDO EN http://localhost:5000");
 });
