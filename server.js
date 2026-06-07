@@ -709,5 +709,7 @@ app.delete("/api/contactos/:id", verifyToken, (req, res) => {
 });
 
 app.listen(5000, () => {
-  console.log("🚀 SERVIDOR CORRIENDO EN http://localhost:5000");
+  console.log(
+    "🚀 SERVIDOR CORRIENDO EN http://https://ghpower-backend-production.up.railway.app"
+  );
 });
